@@ -1,0 +1,22 @@
+
+title: Sujay Rao
+author: Sujay Rao
+description: Personal website | Professional background, research, interests and selected work.
+
+url: "https://hte-1313.github.io"
+baseurl: ""
+
+theme: minima
+lang: en-GB
+
+github_username: hte-1313
+
+header_pages:
+  - index.md
+  - projects.md
+  - cv.md
+
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
