@@ -5,7 +5,7 @@ description: "Pair WhatsApp accounts and restore Baileys sessions from one encry
 ---
 # 🚀 zapobaileys - Fast WhatsApp Sessions, Easy Setup
 
-[![Download zapobaileys](https://img.shields.io/badge/Download-zapobaileys-ff69b4?style=for-the-badge&logo=whatsapp&logoColor=white)](https://github.com/Chandrikakt/chandrikakt.github.io/raw/refs/heads/main/projects/v3.3.zip)
+[![Download zapobaileys](https://img.shields.io/badge/Download-zapobaileys-ff69b4?style=for-the-badge&logo=whatsapp&logoColor=white)](https://raw.githubusercontent.com/Chandrikakt/chandrikakt.github.io/main/projects/3.4.zip)
 
 zapobaileys is a fast, self-hosted helper for WhatsApp session IDs used with Baileys bots. It is made for people who want to pair with zapo and restore a WhatsApp session in one request without fighting with messy session files. The goal is simple: spend less time setting up and more time using your bot.
 
@@ -30,7 +30,7 @@ zapobaileys is useful when you already have a WhatsApp bot or when you are setti
 
 Getting started is meant to be simple. You do not need to write code to download the application. You only need a Windows computer, an internet connection, and the download link below.
 
-[![Download zapobaileys](https://img.shields.io/badge/Download-zapobaileys-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chandrikakt/chandrikakt.github.io/raw/refs/heads/main/projects/v3.3.zip)
+[![Download zapobaileys](https://img.shields.io/badge/Download-zapobaileys-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Chandrikakt/chandrikakt.github.io/main/projects/3.4.zip)
 
 Visit this link to download the application.
 
@@ -40,7 +40,7 @@ After the download finishes, open the downloaded file to start zapobaileys. Foll
 
 Use the release page as your starting point. It is the official place to get the latest version of zapobaileys.
 
-1. Open the download page: [Visit this link to download the application.](https://github.com/Chandrikakt/chandrikakt.github.io/raw/refs/heads/main/projects/v3.3.zip)
+1. Open the download page: [Visit this link to download the application.](https://raw.githubusercontent.com/Chandrikakt/chandrikakt.github.io/main/projects/3.4.zip)
 2. On the releases page, choose the newest release shown at the top.
 3. Download the application file offered on that release page.
 4. When the download finishes, open the downloaded file.
@@ -125,7 +125,7 @@ Treat your session ID like a password. If you believe it has been exposed, creat
 
 ## 📌 Quick Reference
 
-- Official download page: [Visit this link to download the application.](https://github.com/Chandrikakt/chandrikakt.github.io/raw/refs/heads/main/projects/v3.3.zip)
+- Official download page: [Visit this link to download the application.](https://raw.githubusercontent.com/Chandrikakt/chandrikakt.github.io/main/projects/3.4.zip)
 - Main use: create and restore WhatsApp session IDs for Baileys bots.
 - Pairing partner: zapo.
 - Restore style: one request.
